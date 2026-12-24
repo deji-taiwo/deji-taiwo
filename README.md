@@ -1,8 +1,8 @@
-# Taiwo Ayodeji — Product Owner & Product Manager | Design-Led
+# Deji Taiwo — Product Owner & Product Manager | Design-Led
 
 I turn ambiguous problems into shipped, user-loved products.
 
-Design-led product manager in Dallas, TX. I pair user research and product design with front-end fluency to prioritize what matters, de-risk delivery, and measure outcomes.
+Design-led product manager in Dallas, TX. I pair user research and product design with front-end fluency — and Azure fundamentals in progress — to prioritize what matters, de-risk delivery, and measure outcomes.
 
 ## What I do
 - **Discovery:** user research, personas, journey mapping, opportunity sizing
@@ -13,11 +13,11 @@ Design-led product manager in Dallas, TX. I pair user research and product desig
 
 ## Featured product work
 Five flagship case studies, each with a working interactive demo and a matching repo:
-- **CloudLens** — Azure cost & region explorer · [Demo](https://taiwoayodeji.github.io/Cloudlens-Azure-Explorer/) · [Repo](https://github.com/Taiwoayodeji/Cloudlens-Azure-Explorer)
-- **OpsBoard** — enterprise workflow & supply dashboard · [Demo](https://taiwoayodeji.github.io/Opsboard-Workflow-Dashboard/) · [Repo](https://github.com/Taiwoayodeji/Opsboard-Workflow-Dashboard)
-- **CarePath** — therapy matching & care onboarding · [Demo](https://taiwoayodeji.github.io/Carepath-Therapy-Matching/) · [Repo](https://github.com/Taiwoayodeji/Carepath-Therapy-Matching)
-- **OfferPath** — home-selling offer funnel · [Demo](https://taiwoayodeji.github.io/Offerpath-Home-Selling/) · [Repo](https://github.com/Taiwoayodeji/Offerpath-Home-Selling)
-- **StyleLoop** — fashion discovery & styling app · [Demo](https://taiwoayodeji.github.io/Styleloop-Fashion-App/) · [Repo](https://github.com/Taiwoayodeji/Styleloop-Fashion-App)
+- **CloudLens** — Azure cost & region explorer · [Demo](https://deji-taiwo.github.io/Cloudlens-Azure-Explorer/) · [Repo](https://github.com/deji-taiwo/Cloudlens-Azure-Explorer)
+- **OpsBoard** — enterprise workflow & supply dashboard · [Demo](https://deji-taiwo.github.io/Opsboard-Workflow-Dashboard/) · [Repo](https://github.com/deji-taiwo/Opsboard-Workflow-Dashboard)
+- **CarePath** — therapy matching & care onboarding · [Demo](https://deji-taiwo.github.io/Carepath-Therapy-Matching/) · [Repo](https://github.com/deji-taiwo/Carepath-Therapy-Matching)
+- **OfferPath** — home-selling offer funnel · [Demo](https://deji-taiwo.github.io/Offerpath-Home-Selling/) · [Repo](https://github.com/deji-taiwo/Offerpath-Home-Selling)
+- **StyleLoop** — fashion discovery & styling app · [Demo](https://deji-taiwo.github.io/Styleloop-Fashion-App/) · [Repo](https://github.com/deji-taiwo/Styleloop-Fashion-App)
 
 Earlier build work: ChatGifs, Mileage Tracker, Spell the Emoji, Q&A Community App.
 
@@ -25,7 +25,7 @@ Earlier build work: ChatGifs, Mileage Tracker, Spell the Emoji, Q&A Community Ap
 - Learning Azure fundamentals (cloud cost, security, and scalability trade-offs for product decisions) — applied in CloudLens
 
 ## Links
-- Portfolio: https://taiwoayodeji.github.io/
+- Portfolio: https://deji-taiwo.github.io/
 - LinkedIn: https://www.linkedin.com/in/deji-taiwo
 
 _Demo data is sample/illustrative where labeled; metrics in case studies are targets, not claimed results._
