@@ -1,6 +1,6 @@
 # Ayodeji Taiwo — Product Owner & Product Manager | Design-Led
 
-I turn ambiguous problems into shipped, user-loved products.
+I take complex problems from discovery to shipped, user-loved products.
 
 Design-led product manager in Dallas, TX. I pair user research and product design with front-end fluency — and Azure fundamentals in progress — to prioritize what matters, de-risk delivery, and measure outcomes.
 
