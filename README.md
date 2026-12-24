@@ -2,7 +2,7 @@
 
 I turn ambiguous problems into shipped, user-loved products.
 
-Design-led product manager in Dallas, TX. I pair user research and product design with front-end fluency — and Azure fundamentals in progress — to prioritize what matters, de-risk delivery, and measure outcomes.
+Design-led product manager in Dallas, TX. I pair user research and product design with front-end fluency to prioritize what matters, de-risk delivery, and measure outcomes.
 
 ## What I do
 - **Discovery:** user research, personas, journey mapping, opportunity sizing
