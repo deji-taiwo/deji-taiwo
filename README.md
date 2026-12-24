@@ -26,6 +26,6 @@ Earlier build work: ChatGifs, Mileage Tracker, Spell the Emoji, Q&A Community Ap
 
 ## Links
 - Portfolio: https://taiwoayodeji.github.io/
-- LinkedIn: https://www.linkedin.com/in/taiwoayodeji
+- LinkedIn: https://www.linkedin.com/in/deji-taiwo
 
 _Demo data is sample/illustrative where labeled; metrics in case studies are targets, not claimed results._
