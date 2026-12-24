@@ -1,4 +1,4 @@
-# Ayodeji Taiwo — Product Owner & Product Manager | Design-Led
+# Taiwo Ayodeji — Product Owner & Product Manager | Design-Led
 
 I turn ambiguous problems into shipped, user-loved products.
 
