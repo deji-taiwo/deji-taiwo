@@ -1,4 +1,4 @@
-# Deji Taiwo — Product Owner & Product Manager | Design-Led
+# Deji Taiwo — Product Designer & Design-Led Product Manager
 
 I turn ambiguous problems into shipped, user-loved products.
 
@@ -8,7 +8,7 @@ Design-led product manager in Dallas, TX. I pair user research and product desig
 - **Discovery:** user research, personas, journey mapping, opportunity sizing
 - **Product definition:** PRDs, roadmaps, prioritization (RICE / MoSCoW), MVP scoping
 - **Delivery:** user stories, acceptance criteria, backlog ownership, stakeholder trade-offs
-- **Design:** UX/UI, Prototyping, Design systems thinking
+- **Design:** UX/UI, prototyping (Figma, Framer), design systems thinking
 - **Build fluency:** React, TypeScript, JavaScript, Firebase, GitHub Pages / Vercel
 
 ## Featured product work
